@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Rico's dashboard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>.lead,.item{border:1.5px solid var(--edge);border-radius:12px;padding:18px;display:grid;gap:12px;background:var(--card)}.lead.done{opacity:.65}.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.list{display:grid;gap:14px}.item{grid-template-columns:minmax(0,1fr) auto;align-items:center}@media(max-width:700px){.item{grid-template-columns:minmax(0,1fr)}}[aria-pressed=true]{background:#ffd23f;color:#13212d}#login{max-width:420px;display:grid;gap:16px}code{font-size:18px;overflow-wrap:anywhere;user-select:all}form.box{display:grid;gap:14px;max-width:760px}header button{background:transparent;color:#fff}</style>
+</head>
+<body>
+<header><a class="logo" href="/">RicoTheDealer</a><nav id="tabs2" hidden><button data-tab="leads">Requests</button><button data-tab="cars">Cars</button><button data-tab="me">My details</button><button id="out">Sign out</button></nav></header>
+<main class="band">
+  <form id="login"><h2>Sign in</h2>
+    <label for="pw">Password<input id="pw" type="password" autocomplete="current-password"></label>
+    <div id="setup" hidden><p><strong>First time here:</strong> open an authenticator app on your phone (Google Authenticator works), choose to enter a setup key, and type this key:</p><p><code id="secret"></code></p></div>
+    <label for="code">6-digit code from your authenticator app <small>leave empty the first time</small><input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7"></label>
+    <button>Sign in</button></form>
+  <p id="msg" role="status"></p>
+  <section id="leads" class="list" hidden></section>
+  <section id="cars" class="list" hidden>
+    <h2>Cars</h2><p>Only cars marked "On site" are public. Check the price and that the car is still here before you turn one on.</p>
+    <div class="list" id="carlist"></div>
+    <h3 id="formtitle">Add a car</h3>
+    <form class="box" id="carform"><div class="two">
+      <label for="f-year">Year<input id="f-year" inputmode="numeric"></label><label for="f-make">Make<input id="f-make"></label><label for="f-model">Model<input id="f-model"></label><label for="f-trim">Trim<input id="f-trim"></label>
+      <label for="f-price">Price before fees<input id="f-price" inputmode="numeric"></label><label for="f-miles">Miles<input id="f-miles" inputmode="numeric"></label><label for="f-stock">Stock number<input id="f-stock"></label><label for="f-vin">VIN<input id="f-vin" maxlength="17"></label>
+      <label for="f-body">Body style<input id="f-body" placeholder="4-door SUV"></label><label for="f-drive">Drive<input id="f-drive" placeholder="AWD"></label>
+      <label for="f-shape">Drawing if no photo<select id="f-shape"><option value="suv">SUV</option><option value="boxy">Jeep style</option><option value="sedan">Sedan</option><option value="coupe">Coupe</option><option value="truck">Truck</option></select></label><label for="f-url">Dealership listing link<input id="f-url" type="url"></label></div>
+      <label for="f-photo">Photo <small>JPG or PNG</small><input id="f-photo" type="file" accept="image/jpeg,image/png"></label>
+      <div class="acts"><button>Save car</button><button type="button" class="plain" id="f-clear">Clear</button></div></form>
+    <h3>Add many at once</h3><p>Choose a CSV spreadsheet with column names in the first row: Year, Make, Model, Trim, Price, Miles, Stock, VIN, Body, Drive, URL. Cars with a stock number or VIN you already have are updated.</p>
+    <input id="csv" type="file" accept=".csv,text/csv" aria-label="CSV file">
+  </section>
+  <section id="me" hidden><form class="box" id="meform"><h2>My details</h2><p>Your phone and email show on the public site. Leave one empty to hide it.</p>
+    <label for="s-phone">Phone<input id="s-phone" type="tel"></label><label for="s-email">Email<input id="s-email" type="email"></label>
+    <div class="two"><label for="s-docFee">Document fee<input id="s-docFee" inputmode="numeric"></label><label for="s-filingFee">Electronic filing fee<input id="s-filingFee" inputmode="numeric"></label></div><button>Save</button></form></section>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

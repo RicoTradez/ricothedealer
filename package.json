@@ -1,0 +1,8 @@
+{
+  "name": "ricothedealer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RicoTheDealer: used-car site with document upload and a private dashboard",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: ricothedealer
+    runtime: node
+    plan: starter # a paid plan is needed: the free one has no disk, so uploads would vanish
+    buildCommand: "true"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /data
+      - key: ADMIN_PASSWORD # Render asks you to type this; 12 characters or more
+        sync: false
+      - key: DATA_KEY # encrypts customer files; never change it after launch
+        generateValue: true
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
