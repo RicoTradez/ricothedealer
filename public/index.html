@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RicoTheDealer</title>
-<meta name="claude:search" content="Used-car shopping site for RicoTheDealer, a salesperson at Knight Claremont Chrysler Dodge Jeep Ram. Shoppers search and filter cars, see the price with dealer fees, pick one, add a driver's license and insurance card, and choose extended warranty or GAP coverage. Sunny car-lot look with red, sky blue and yellow, in the spirit of Amazon Autos.">
-<meta name="description" content="Used cars from Rico at Knight Claremont Chrysler Dodge Jeep Ram. Pick a car, send your paperwork from your phone, and choose the coverage you want.">
+<meta name="claude:search" content="Used-car site for RicoTheDealer, a salesperson at Knight Claremont Chrysler Dodge Jeep Ram. Shoppers type a car's stock number into the license plate of a big drawn muscle car, or browse cars with fees included, then send their info, license, insurance and warranty or GAP choices. Bold pink, cobalt and yellow poster look with palm trees and wide lettering.">
+<meta name="description" content="See a car you like at Knight Claremont Chrysler Dodge Jeep Ram? Type the stock number and Rico gets back to you.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@600;800;900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -77,65 +77,107 @@
 
 <p id="ribbon">The form on this page can't send yet, and files you add stay on your device. To reach Rico, call or text 909-832-0455.</p>
 
-<header>
-  <a class="logo" href="#top">RicoTheDealer</a>
-  <nav aria-label="Main"><a href="#cars">Cars</a><a href="#coverage">Coverage</a><a href="#start">Send paperwork</a><a href="#contact">Contact</a></nav>
-</header>
-
 <main id="top">
 <section class="hero">
-  <svg class="scene" id="scene" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
-      <linearGradient id="lot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--lot1)"/><stop offset="1" stop-color="var(--lot2)"/></linearGradient>
-    </defs>
-    <rect width="1440" height="620" fill="url(#sky)"/>
-    <circle cx="1090" cy="120" r="46" fill="var(--sun)"/>
-    <path fill="var(--m1)" d="M0 420 160 372Q230 350 300 372L470 340 620 316 760 226 850 170Q886 146 924 174L1030 262 1120 218Q1166 196 1210 226L1320 304 1440 340V480H0Z"/>
-    <path fill="var(--snow)" d="M776 216 850 170Q886 146 924 174L984 224 946 216 926 236 894 208 866 232 838 208 812 226ZM1090 233 1120 218Q1166 196 1210 226L1244 250 1212 244 1190 256 1164 234 1138 250 1120 234Z"/>
-    <path fill="var(--m2)" d="M0 446Q120 380 240 412T500 386 760 418 1010 382 1240 414 1440 388V500H0Z"/>
-    <path fill="var(--m3)" d="M0 470Q180 430 380 456T780 446 1160 458 1440 440V510H0Z"/>
-    <path fill="var(--glow)" d="M846 474V398H1392V474Z"/>
-    <path fill="var(--wall)" d="M826 372H1412V402H826ZM846 402H862V474H846ZM980 402H992V474H980ZM1114 402H1126V474H1114ZM1248 402H1260V474H1248ZM1376 402H1392V474H1376Z"/>
-    <path fill="#c8281b" d="M826 364H1412V384H826Z"/>
-    <path fill="url(#lot)" d="M0 472H1440V620H0Z"/>
-    <path stroke="var(--line)" stroke-width="5" d="M60 620 190 486M330 620 420 486M600 620 652 486M880 620 884 486M1150 620 1112 486M1420 620 1340 486"/>
-    <use href="#boxy" x="40" y="424" width="356" height="151" color="#ffc928"/>
-    <use href="#sedan" x="1068" y="428" width="350" height="149" color="#f4f7f9"/>
-    <use href="#suv" x="720" y="432" width="350" height="149" color="#2f6fb5"/>
-    <use href="#coupe" x="372" y="436" width="410" height="174" color="#d62a1c"/>
+  <header><nav aria-label="Main"><a href="#cars">Cars</a><a href="#coverage">Coverage</a><a href="#contact">Contact</a></nav><span id="quick"></span></header>
+  <svg class="scene" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><g id="palm"><path d="M-7 0Q-20-140 6-262L18-260Q0-130 14 0Z"/><path transform="rotate(-172 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(-140 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(-104 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(-66 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(-32 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(2 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(30 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/><path transform="rotate(-196 12 -262)" d="M12-262Q58-312 132-258Q66-284 12-262Z"/></g></defs>
+    <circle cx="720" cy="300" r="250" fill="var(--sun)"/>
+    <g fill="var(--pink2)"><use href="#palm" transform="translate(150 500) scale(1.5)"/><use href="#palm" transform="translate(330 500) scale(-1.05 1.05)"/><use href="#palm" transform="translate(1290 500) scale(-1.55 1.55)"/><use href="#palm" transform="translate(1120 500) scale(1.1)"/></g>
+    <path fill="var(--road)" d="M0 450H1440V560H0Z"/>
   </svg>
-  <svg id="flags" viewBox="0 0 1440 96" aria-hidden="true"></svg>
-  <div class="in">
-    <h1>RicoTheDealer</h1>
-    <p>Used cars at Knight Claremont Chrysler Dodge Jeep Ram. Pick one, send your paperwork from your phone, and I'll have it ready when you get here.</p>
-    <form id="find" role="search"><label class="sr" for="q">Search cars</label><input id="q" type="search" placeholder="Try Jeep, Charger or SUV" autocomplete="off"><button>Search</button></form>
-  </div>
+  <h1>RicoTheDealer</h1>
+  <p class="pitch">See a car you like? Type the stock number on the plate and I'll get you the details.</p>
+  <form id="find" novalidate>
+    <svg viewBox="0 0 1000 560" aria-hidden="true">
+      <ellipse cx="500" cy="528" rx="440" ry="18" fill="#150d1f" opacity=".35"/>
+      <path fill="#150d1f" d="M112 400H246V506Q246 528 224 528H134Q112 528 112 506ZM754 400H888V506Q888 528 866 528H776Q754 528 754 506Z"/>
+      <path fill="#150d1f" d="M230 470H770V526H230Z"/>
+      <path fill="var(--paint)" d="M262 196 330 66Q344 40 384 37 500 28 616 37 656 40 670 66L738 196Z"/>
+      <path fill="#150d1f" opacity=".28" d="M262 196 330 66Q344 40 384 37 372 50 364 66L300 196ZM738 196 670 66Q656 40 616 37 628 50 636 66L700 196Z"/>
+      <path fill="#1d1430" d="M306 188 360 84Q368 68 392 66 500 58 608 66 632 68 640 84L694 188Z"/>
+      <path fill="#8fa2ff" opacity=".45" d="M372 188 450 63 506 61 430 188ZM462 188 536 61 556 62 484 188Z"/>
+      <path fill="var(--paint)" d="M118 220Q130 190 182 186 500 174 818 186 870 190 882 220L914 304Q924 340 918 388L906 446Q900 470 868 472H132Q100 470 94 446L82 388Q76 340 86 304Z"/>
+      <path fill="#fff" opacity=".5" d="M128 208Q140 192 182 188 500 176 818 188 860 192 872 208 500 188 128 208Z"/>
+      <path fill="#150d1f" opacity=".22" d="M79 350Q300 372 500 372T921 350Q922 366 918 388L906 446Q900 470 868 472H132Q100 470 94 446L82 388Q78 366 79 350Z"/>
+      <path fill="#150d1f" d="M136 252Q142 226 172 226H828Q858 226 864 252L870 272Q872 298 842 298H158Q128 298 130 272Z"/>
+      <rect class="lit" data-n="0" x="360" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="0" x="604" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="1" x="316" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="1" x="648" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="2" x="272" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="2" x="692" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="3" x="228" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="3" x="736" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="4" x="184" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="4" x="780" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="5" x="140" y="240" width="36" height="42" rx="9"/><rect class="lit" data-n="5" x="824" y="240" width="36" height="42" rx="9"/>
+      <text x="500" y="272" text-anchor="middle" font-family="Unbounded,Arial,sans-serif" font-weight="800" font-size="25" letter-spacing="7" fill="#e6e4f2">RICO</text>
+      <path fill="#150d1f" d="M166 440H834L812 506Q500 524 188 506Z"/>
+      <g fill="#cfd0e6"><rect x="206" y="466" width="92" height="30" rx="15"/><rect x="702" y="466" width="92" height="30" rx="15"/></g><g fill="#3a3050"><rect x="215" y="473" width="74" height="16" rx="8"/><rect x="711" y="473" width="74" height="16" rx="8"/></g>
+    </svg>
+    <div class="tag"><label for="q">Stock number</label><input id="q" placeholder="FA7554" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" enterkeyhint="go"></div>
+    <button>Find my car</button>
+  </form>
+  <div class="paints" role="group" aria-label="Paint the car"></div>
+</section>
+<p id="hint" role="status">Stock numbers are on every car in the <a href="https://www.claremontcdjr.com/used-vehicles/" target="_blank" rel="noopener">dealership's inventory</a>. Not listed below? Type it anyway.</p>
+
+<section class="band blue" id="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>Spot it</b>Find a car here, on the lot or on the dealership's site, and grab its stock number.</li>
+    <li><b>Send it</b>Type the number with your name and phone. Add your license and insurance if you want a head start.</li>
+    <li><b>Drive it</b>I make sure it's here and get back to you. You come drive it.</li>
+  </ol>
 </section>
 
 <section class="band" id="cars">
-  <div class="top"><h2>Cars on the lot</h2>
-    <div class="tools">
-      <label for="type">Type<select id="type"><option value="">All types</option></select></label>
-      <label for="max">Most I'd pay<select id="max"><option value="">Any price</option><option value="30000">$30,000</option><option value="40000">$40,000</option><option value="50000">$50,000</option><option value="75000">$75,000</option></select></label>
-      <label for="sort">Sort by<select id="sort"><option value="low">Lowest price</option><option value="high">Highest price</option><option value="new">Newest year</option></select></label>
-    </div></div>
+  <h2>On the lot</h2>
+  <div class="tools">
+    <label for="find2">Search<input id="find2" type="search" placeholder="Jeep, coupe, 2023" autocomplete="off"></label>
+    <label for="type">Type<select id="type"><option value="">All types</option></select></label>
+    <label for="max">Max price<select id="max"><option value="">Any price</option><option value="30000">$30,000</option><option value="40000">$40,000</option><option value="50000">$50,000</option><option value="75000">$75,000</option></select></label>
+    <label for="sort">Sort by<select id="sort"><option value="low">Lowest price</option><option value="high">Highest price</option><option value="new">Newest year</option></select></label>
+  </div>
   <p id="count" role="status">Loading cars…</p>
   <div id="grid"></div>
   <p class="fine" id="pricenote"></p>
 </section>
 
-<section class="band sun">
-  <h2>How it works</h2>
-  <ol class="steps">
-    <li><b>Pick your car</b>See the price with dealer fees included. Can't find it? Tell me what you want and I'll look.</li>
-    <li><b>Send your paperwork</b>Take a photo of your driver's license and insurance card, or skip it and bring them in.</li>
-    <li><b>Come drive it</b>I confirm the car is here, answer your questions, and we finish at the dealership.</li>
-  </ol>
+<section class="band pink" id="start">
+  <h2>Make it yours</h2>
+  <div class="deal">
+    <form id="deal" novalidate>
+      <ol id="tabs" aria-label="Steps"></ol>
+      <fieldset data-t="You"><legend>Which car, and who's asking?</legend>
+        <label for="stock"><span>Stock number <small>no idea yet? leave it empty</small></span><input id="stock" class="big" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" list="stocks"></label><datalist id="stocks"></datalist>
+        <div class="two"><label for="name">Name<input id="name" autocomplete="name" maxlength="100"></label>
+        <label for="phone">Phone<input id="phone" type="tel" autocomplete="tel" maxlength="30"></label></div>
+        <details id="more"><summary>Add email, payment or a trade-in</summary><div>
+          <label for="email">Email<input id="email" type="email" autocomplete="email" maxlength="120"></label>
+          <div class="two"><label for="reach">Best way to reach you<select id="reach"><option>Text</option><option>Call</option><option>Email</option></select></label>
+          <label for="pay">How you'd like to pay<select id="pay"><option>Not sure yet</option><option>Finance</option><option>Cash</option></select></label></div>
+          <label for="trade"><span>Trade-in <small>year, make, model, miles</small></span><input id="trade" maxlength="200"></label></div></details>
+      </fieldset>
+      <fieldset data-t="Extras" hidden><legend>Get a head start</legend>
+        <p>All of this is optional. Skip it and we'll sort it out in person.</p>
+        <div class="two">
+          <div class="drop" id="drop-license"><label for="license"><b>Driver's license</b><span>Photo or PDF, front side, up to 12 MB</span></label><input id="license" type="file" accept="image/jpeg,image/png,application/pdf"><div class="got"></div></div>
+          <div class="drop" id="drop-insurance"><label for="insurance"><b>Insurance card</b><span>Photo or PDF, up to 12 MB</span></label><input id="insurance" type="file" accept="image/jpeg,image/png,application/pdf"><div class="got"></div></div>
+        </div>
+        <p class="fine" id="docnote">Files are encrypted, used only for your purchase, and deleted after 30 days. Never send a Social Security or card number here.</p>
+        <div role="radiogroup" aria-labelledby="wl"><b id="wl">Extended warranty</b><div class="opts">
+          <label><input type="radio" name="warranty" id="w0" value="No thanks" checked>No thanks</label><label><input type="radio" name="warranty" id="w1" value="Engine and transmission">Engine and transmission</label><label><input type="radio" name="warranty" id="w2" value="Broader coverage">Broader coverage</label><label><input type="radio" name="warranty" id="w3" value="Explain it to me">Explain it to me</label></div></div>
+        <div role="radiogroup" aria-labelledby="gl" id="gapbox"><b id="gl">GAP</b><div class="opts">
+          <label><input type="radio" name="gap" id="g0" value="No thanks" checked>No thanks</label><label><input type="radio" name="gap" id="g1" value="Quote me">Yes, quote me</label><label><input type="radio" name="gap" id="g2" value="Explain it to me">Explain it to me</label></div><p class="fine" id="gapcash" hidden>You chose cash, so GAP doesn't apply.</p></div>
+        <p class="fine">I'll send you the price and contract to review. Nothing is charged here.</p>
+      </fieldset>
+      <fieldset data-t="Send" hidden><legend>Look good?</legend>
+        <dl id="review"></dl>
+        <label for="note"><span>Anything else? <small>optional</small></span><textarea id="note" rows="2" maxlength="1000"></textarea></label>
+        <label class="tick"><input type="checkbox" id="consent"><span>Rico may contact me about this car and use what I send to prepare my purchase. This isn't a contract, and it doesn't hold the car.</span></label>
+      </fieldset>
+      <p id="err" role="alert"></p>
+      <div class="nav"><button type="button" id="back" class="plain">Back</button><button type="button" id="skip" class="plain">Skip extras</button><button id="next">Next</button></div>
+    </form>
+    <div id="done" tabindex="-1" hidden></div>
+    <aside id="sum" aria-label="Your car" aria-live="polite"></aside>
+  </div>
 </section>
 
-<section class="band" id="coverage">
-  <h2>Coverage you can add, or skip</h2>
+<section class="band yellow" id="coverage">
+  <h2>Coverage, without the pressure</h2>
   <div class="two">
     <article><h3>Extended warranty</h3>
       <p>Helps pay for covered repairs after the factory warranty runs out. It's a service contract, so what's covered and any deductible depend on the plan.</p>
@@ -144,64 +186,21 @@
     </article>
     <article><h3>GAP</h3>
       <p>If a financed car is totaled or stolen, insurance pays what the car is worth, which can be less than you owe. GAP can cover that difference.</p>
-      <div class="bars" role="img" aria-label="Example: you owe $28,000, insurance pays $23,000, and GAP can cover the $5,000 left."><i style="width:76%" class="b1">Insurance pays $23,000</i><i style="width:24%" class="b3">GAP $5,000</i></div>
+      <div class="bars" role="img" aria-label="Example: you owe $28,000, insurance pays $23,000, and GAP can cover the $5,000 left."><i style="width:72%" class="b1">Insurance pays $23,000</i><i style="width:28%" class="b2">GAP $5,000</i></div>
       <p class="fine">Example only: you owe $28,000 on the loan. GAP doesn't apply if you pay cash.</p>
     </article>
   </div>
   <p><strong>Both are optional.</strong> You don't need either one to buy or finance a car.</p>
 </section>
 
-<section class="band sky" id="start">
-  <h2>Start your purchase</h2>
-  <div class="deal">
-    <form id="deal" novalidate>
-      <ol id="tabs" aria-label="Steps"></ol>
-      <fieldset data-t="Your info"><legend>Which car, and how do I reach you?</legend>
-        <label for="car">Car<select id="car"><option value="">Help me choose</option></select></label>
-        <div class="two"><label for="name">Full name<input id="name" autocomplete="name" maxlength="100"></label>
-        <label for="phone">Phone<input id="phone" type="tel" autocomplete="tel" maxlength="30"></label></div>
-        <label for="email"><span>Email <small>optional</small></span><input id="email" type="email" autocomplete="email" maxlength="120"></label>
-        <div class="two"><label for="reach">Best way to reach you<select id="reach"><option>Text</option><option>Call</option><option>Email</option></select></label>
-        <label for="pay">How you'd like to pay<select id="pay"><option>Not sure yet</option><option>Finance</option><option>Cash</option></select></label></div>
-        <label for="trade"><span>Trade-in <small>optional: year, make, model, miles</small></span><input id="trade" maxlength="200"></label>
-      </fieldset>
-      <fieldset data-t="Documents" hidden><legend>Add your license and insurance</legend>
-        <p>Take a photo or choose a file. You can skip this and bring them with you.</p>
-        <div class="two">
-          <div class="drop" id="drop-license"><input id="license" type="file" accept="image/jpeg,image/png,application/pdf"><label for="license"><b>Driver's license</b><span>Front side. JPG, PNG or PDF, up to 12 MB.</span></label><div class="got"></div></div>
-          <div class="drop" id="drop-insurance"><input id="insurance" type="file" accept="image/jpeg,image/png,application/pdf"><label for="insurance"><b>Insurance card</b><span>Current card or policy page. JPG, PNG or PDF, up to 12 MB.</span></label><div class="got"></div></div>
-        </div>
-        <p class="fine" id="docnote">Files are encrypted, used only for your purchase, and deleted after 30 days. Never send a Social Security or card number here.</p>
-      </fieldset>
-      <fieldset data-t="Coverage" hidden><legend>Want any coverage?</legend>
-        <p>Pick what you want and I'll send you the price and contract to review. Nothing is charged here.</p>
-        <div class="two">
-        <div role="radiogroup" aria-labelledby="wl" class="opts"><b id="wl">Extended warranty</b>
-          <label><input type="radio" name="warranty" id="w0" value="No thanks" checked>No thanks</label><label><input type="radio" name="warranty" id="w1" value="Engine and transmission">Engine and transmission</label><label><input type="radio" name="warranty" id="w2" value="Broader coverage">Broader coverage</label><label><input type="radio" name="warranty" id="w3" value="Explain it to me">Explain it to me</label></div>
-        <div role="radiogroup" aria-labelledby="gl" class="opts" id="gapbox"><b id="gl">GAP</b>
-          <label><input type="radio" name="gap" id="g0" value="No thanks" checked>No thanks</label><label><input type="radio" name="gap" id="g1" value="Quote me">Yes, quote me</label><label><input type="radio" name="gap" id="g2" value="Explain it to me">Explain it to me</label><p class="fine" id="gapcash" hidden>You chose cash, so GAP doesn't apply.</p></div></div>
-      </fieldset>
-      <fieldset data-t="Send" hidden><legend>Check it and send</legend>
-        <dl id="review"></dl>
-        <label for="note"><span>Anything else? <small>optional</small></span><textarea id="note" rows="3" maxlength="1000"></textarea></label>
-        <label class="tick"><input type="checkbox" id="consent"><span>Rico may contact me about this car and use these documents to prepare my purchase. This isn't a contract, and it doesn't hold the car.</span></label>
-      </fieldset>
-      <p id="err" role="alert"></p>
-      <div class="nav"><button type="button" id="back" class="plain">Back</button><button id="next">Continue</button></div>
-    </form>
-    <div id="done" tabindex="-1" hidden></div>
-    <aside id="sum" aria-label="Your car"></aside>
-  </div>
-</section>
-
-<section class="band red" id="contact">
-  <h2>Talk to Rico</h2>
+<section class="band blue" id="contact">
+  <h2>Hit me up</h2>
   <div id="reachme"></div>
   <address>Knight Claremont Chrysler Dodge Jeep Ram<br>620 Auto Center Drive, Claremont, CA 91711</address>
 </section>
 </main>
 
-<footer><b>RicoTheDealer</b><p>The page of a salesperson at Knight Claremont Chrysler Dodge Jeep Ram. Cars are sold by the dealership. Prices and availability can change, and every purchase depends on the dealership's final paperwork.</p><nav aria-label="Footer"><a href="#cars">Cars</a><a href="#coverage">Coverage</a><a href="#start">Send paperwork</a><a href="https://www.claremontcdjr.com/used-vehicles/">Dealership's full inventory</a></nav></footer>
+<footer><b>RicoTheDealer</b><p>The page of a salesperson at Knight Claremont Chrysler Dodge Jeep Ram. Cars are sold by the dealership. Prices and availability can change, and every purchase depends on the dealership's final paperwork.</p><nav aria-label="Footer"><a href="#cars">Cars</a><a href="#coverage">Coverage</a><a href="#start">Send your info</a><a href="https://www.claremontcdjr.com/used-vehicles/">Dealership's full inventory</a></nav></footer>
 
 <dialog id="view" aria-labelledby="vt"></dialog>
 <script src="app.js"></script>

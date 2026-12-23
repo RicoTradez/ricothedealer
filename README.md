@@ -1,6 +1,6 @@
 # RicoTheDealer
 
-Customers pick a car, add a driver's license and insurance card, and choose extended warranty or GAP. Rico sees every request at `/admin`.
+Customers type a stock number or pick a car, add a driver's license and insurance card, and choose extended warranty or GAP. Rico sees every request at `/admin`.
 
 ## Put it online (Render)
 

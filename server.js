@@ -153,12 +153,13 @@ async function handle(req, res) {
 
   if (m === 'POST' && p === '/api/leads') {
     if (tooMany('lead:' + ipOf(req), 10, 60) || tooMany('leads', 200, 60)) throw new Bad(429, 'Too many requests right now. Please try again in an hour.');
-    const v = await readJsonBody(req), car = cars.find(c => c.id === v.car && c.show);
+    const v = await readJsonBody(req), stock = text(v.stock, 20).toUpperCase().replace(/[^A-Z0-9-]/g, '');
+    const car = cars.find(c => c.show && c.id === v.car) || (stock && cars.find(c => c.show && c.stock.toUpperCase() === stock));
     const l = { id: crypto.randomUUID(), ref: Array.from(crypto.randomBytes(6), b => B32[b & 31]).join(''), at: Date.now(), done: false,
       name: text(v.name, 100), phone: text(v.phone, 30), email: text(v.email, 120), reach: pick(v.reach, ['Text', 'Call', 'Email']), pay: pick(v.pay, ['Not sure yet', 'Finance', 'Cash']),
       trade: text(v.trade, 200), note: text(v.note, 1000), warranty: pick(v.warranty, ['No thanks', 'Engine and transmission', 'Broader coverage', 'Explain it to me']),
       gap: v.pay === 'Cash' ? 'No thanks' : pick(v.gap, ['No thanks', 'Quote me', 'Explain it to me']),
-      car: car ? { id: car.id, title: [car.year, car.make, car.model, car.trim].filter(Boolean).join(' '), stock: car.stock, total: car.price + settings.docFee + settings.filingFee } : null, docs: {} };
+      car: car ? { id: car.id, title: [car.year, car.make, car.model, car.trim].filter(Boolean).join(' '), stock: car.stock, total: car.price + settings.docFee + settings.filingFee } : null, stock: car ? '' : stock, docs: {} };
     if (!l.name) throw new Bad(400, 'Please enter your name.');
     if (l.phone.replace(/\D/g, '').length < 10) throw new Bad(400, 'Please enter a phone number with area code.');
     if (l.email && !/^\S+@\S+\.\S+$/.test(l.email)) throw new Bad(400, 'That email address does not look right.');
